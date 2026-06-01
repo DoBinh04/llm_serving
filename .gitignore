@@ -1,0 +1,5 @@
+.env
+train/train_dataset.jsonl
+__pycache__/
+*.pyc
+.DS_Store
